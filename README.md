@@ -72,7 +72,7 @@ Yes. The exit codes are the contract; `--report json` gives machine-readable det
 Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
 
 **What about very large inputs?**
-It streams strings where the format allows, so memory stays roughly flat.
+It reads the whole file into memory, then checks one line at a time.
 
 
 ## Contributing
